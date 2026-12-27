@@ -1,0 +1,13 @@
+enroll alice
+enroll bob
+enroll carol    # course is full
+enroll dan
+enroll carol    # duplicate
+enroll erin     # no prerequisite
+revoke carol
+drop alice      # carol is skipped, dan is promoted
+drop alice      # repeated drop
+status
+grant carol
+drop bob        # carol gets the seat
+status
